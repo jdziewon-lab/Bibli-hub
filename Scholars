@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zestawienie hermeneutyki – porównanie teologów</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8fafc;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid #d1d5db;
+      padding: 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #e5e7eb;
+      font-weight: 700;
+    }
+    tr:nth-child(even) {
+      background-color: #f9fafb;
+    }
+  </style>
+</head>
+<body class="text-gray-900 font-sans">
+  <div class="max-w-7xl mx-auto py-10 px-4">
+    <h1 class="text-3xl font-bold text-center mb-8">Zestawienie hermeneutyki – porównanie wybranych teologów i interpretatorów</h1>
+    <div class="overflow-x-auto shadow-lg rounded-lg">
+      <table class="min-w-full bg-white">
+        <thead>
+          <tr>
+            <th>Postać</th>
+            <th>Rodzaj hermeneutyki / klucz interpretacyjny</th>
+            <th>Jak rozumie tekst / znaczenie</th>
+            <th>Cel interpretacji / funkcja hermeneutyki</th>
+            <th>Mocne strony</th>
+            <th>Ryzyka / ograniczenia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Łukasz Niesiołowski‑Spanò</td><td>Historyczno-krytyczna / religioznawcza</td><td>Tekst jako dokument kulturowy i religijny starożytności</td><td>Odsłonić kontekst, funkcje społeczne, ideologiczne</td><td>Rzetelność historyczna, demitologizacja</td><td>Brak głębi duchowej, redukcja teologii do historii</td></tr>
+          <tr><td>Tim Mackie</td><td>Narracyjno-kanoniczna (ewangelikalna)</td><td>Tekst jako całościowa opowieść zbawienia i relacji Boga z ludźmi</td><td>Prowadzić do duchowego zrozumienia i życia Pismem</td><td>Spójność narracyjna, duchowy wymiar, dostępność</td><td>Możliwość zbyt harmonijnej lektury, pominięcie napięć tekstu</td></tr>
+          <tr><td>Dietrich Bonhoeffer</td><td>Egzystencjalno-chrystocentryczna</td><td>Tekst jako spotkanie z Chrystusem, wezwanie do uczniostwa</td><td>Transformować życie wierzącego, wezwanie do odpowiedzialności</td><td>Duchowość, etyka, praktyka wiary</td><td>Mniej analityczna, wymaga osobistego zaangażowania</td></tr>
+          <tr><td>Daniel McClellan</td><td>Historyczno-krytyczna / kognitywno-religioznawcza</td><td>Tekst jako wyraz ludzkich koncepcji Boga, zmiennych w czasie</td><td>Wyjaśniać, jak ludzie rozumieli Boga w różnych epokach</td><td>Krytyka fundamentalizmu, kontekstualizacja</td><td>Redukcja transcendencji, mniej miejsca dla wiary egzystencjalnej</td></tr>
+          <tr><td>Marcin Majewski</td><td>Egzegetyczno-kontekstualna / katolicka</td><td>Tekst jako „żywe Słowo” zakorzenione w historii i tradycji kościelnej</td><td>Pogłębiać wiarę przez lekturę biblijną i świadomość historyczną</td><td>Równowaga intelekt-duchowość, integracja wiary i nauki</td><td>Możliwe ograniczenia konfesyjne, mniej radykalnych aspektów ducha</td></tr>
+          <tr><td>Jordan Peterson</td><td>Psychologiczno-archetypiczna / symboliczna</td><td>Teksty religijne jako mapy psychiki, archetypy sensu</td><td>Pomóc jednostce rozwijać życie moralne i znaczenie</td><td>Silny wymiar psychologiczny, integracja życia i symboli</td><td>Redukcja religii do psychologii, brak transcendencji jako realnej Osoby</td></tr>
+          <tr><td>N. T. Wright</td><td>Narracyjno-historyczna / nowa perspektywa Pawła</td><td>Tekst jako część Bożego planu zbawienia osadzonego w historii</td><td>Połączyć historię, eschatologię i teologię dla życia wierzącego</td><td>Powrót do zmartwychwstania jako klucz, krytyka uproszczonych wykładni</td><td>Może być skomplikowany dla laików, napięcia teologiczne</td></tr>
+          <tr><td>Charles Taze Russell</td><td>Literalno-milenijna / restauracjonistyczna</td><td>Biblia jako dokładne objawienie planu Boga; proroctwa i chronologia jako klucz</td><td>Odsłonić Boski plan wieków, przygotować wiernych na Królestwo Boże</td><td>Silna spójność eschatologiczna, poczucie misji i porządku</td><td>Tendencja do dogmatyzmu, problem z reinterpretacją proroctw</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-center text-gray-500 mt-8">© 2025 Zestawienie przygotowane przez ChatGPT – na podstawie źródeł teologicznych i opracowań naukowych.</p>
+  </div>
+</body>
+</html>
